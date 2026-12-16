@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Выберите активности и исторические места для путешествия по Карелии.">
+  <title>Сборка маршрута — Карелия зимой</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/route.css">
+</head>
+<body>
+  <header class="route-header">
+    <nav class="route-nav d-flex align-items-center" aria-label="Основная навигация">
+      <img class="route-logo" src="logo/logo.png" alt="Карелия зимой">
+      <ul class="route-nav-list d-flex align-items-center list-unstyled m-0">
+        <li><button type="button" class="route-nav-link">О проекте</button></li>
+        <li><a href="activities.html" class="route-nav-link">Каталог активностей</a></li>
+        <li><button type="button" class="route-nav-link">Каталог мест</button></li>
+        <li><button type="button" class="route-nav-link" aria-current="page">Форма заявки</button></li>
+        <li><button type="button" class="route-nav-link">Контакты</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container route-container">
+    <header class="route-intro">
+      <h1 class="route-title">Сборка<br>маршрута</h1>
+      <p class="route-subtitle">заполните форму,<br>и мы свяжемся с вами</p>
+    </header>
+
+    <!-- novalidate отключает стандартную проверку браузера, чтобы js мог показать своё окно ошибки -->
+    <form class="route-form d-flex flex-column" id="route-form" novalidate>
+      <section aria-labelledby="route-activities-title">
+        <h2 class="route-heading" id="route-activities-title">Активности</h2>
+        <!-- 1 сетка bootstrap для активностей и мест: 2 карточки в ряд, от 1200 px - 3 -->
+        <ul class="row row-cols-2 row-cols-xl-3 justify-content-center route-cards list-unstyled mb-0">
+          <li class="col">
+            <!-- btn-check скрывает чекбокс, for совпадает с id, поэтому клик по карточке меняет выбор -->
+            <input class="btn-check route-choice" type="checkbox" name="activities" id="choice-skis" value="Горные лыжи">
+            <label class="card route-card route-card-light" for="choice-skis">
+              <img class="card-img" src="images/skisR.JPG" alt="" loading="lazy">
+              <!-- card-img-overlay ставит название поверх фото карточки -->
+              <span class="card-img-overlay route-card-name">Горные лыжи</span>
+            </label>
+          </li>
+          <li class="col">
+            <input class="btn-check route-choice" type="checkbox" name="activities" id="choice-snowboard" value="Сноуборды">
+            <label class="card route-card" for="choice-snowboard">
+              <img class="card-img" src="images/snowboardR.JPG" alt="" loading="lazy">
+              <span class="card-img-overlay route-card-name">Сноуборды</span>
+            </label>
+          </li>
+          <li class="col">
+            <input class="btn-check route-choice" type="checkbox" name="activities" id="choice-snowmobile" value="Снегоходы">
+            <label class="card route-card route-card-light" for="choice-snowmobile">
+              <img class="card-img" src="images/snowmobileR.JPG" alt="" loading="lazy">
+              <span class="card-img-overlay route-card-name">Снегоходы</span>
+            </label>
+          </li>
+          <li class="col">
+            <input class="btn-check route-choice" type="checkbox" name="activities" id="choice-fishing" value="Рыбалка">
+            <label class="card route-card" for="choice-fishing">
+              <img class="card-img" src="images/fishingR.JPG" alt="" loading="lazy">
+              <span class="card-img-overlay route-card-name">Рыбалка</span>
+            </label>
+          </li>
+          <li class="col">
+            <input class="btn-check route-choice" type="checkbox" name="activities" id="choice-foot" value="Пешие прогулки">
+            <label class="card route-card route-card-light" for="choice-foot">
+              <img class="card-img" src="images/footR.JPG" alt="" loading="lazy">
+              <span class="card-img-overlay route-card-name">Пешие прогулки</span>
+            </label>
+          </li>
+          <li class="col">
+            <input class="btn-check route-choice" type="checkbox" name="activities" id="choice-dogs" value="Собачьи упряжки">
+            <label class="card route-card" for="choice-dogs">
+              <img class="card-img" src="images/dogsR.JPG" alt="" loading="lazy">
+              <span class="card-img-overlay route-card-name">Собачьи упряжки</span>
+            </label>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="route-help-activities">
+        <h2 class="route-heading" id="route-help-activities">Не знаете, что выбрать?</h2>
+        <figure class="row route-promo align-items-start mb-0">
+          <figcaption class="col-12 col-sm-5">
+            <p>Посмотрите нашу<br>программу активностей</p>
+            <a class="btn route-button route-button-blue" href="activities.html">К активностям</a>
+          </figcaption>
+          <figure class="col-12 col-sm-7 mb-0">
+            <img class="route-promo-image" src="images/toActivitiesR.webp" alt="Подъёмники на заснеженном склоне" loading="lazy">
+          </figure>
+        </figure>
+      </section>
+
+      <section aria-labelledby="route-places-title">
+        <h2 class="route-heading" id="route-places-title">Исторические места</h2>
+        <ul class="row row-cols-2 row-cols-xl-3 justify-content-center route-cards list-unstyled mb-0">
+          <li class="col">
+            <input class="btn-check route-choice" type="checkbox" name="places" id="choice-kizhi" value="Остров Кижи">
+            <label class="card route-card route-card-light" for="choice-kizhi">
+              <img class="card-img" src="images/kizhiR.JPG" alt="" loading="lazy">
+              <span class="card-img-overlay route-card-name">Остров Кижи</span>
+            </label>
+          </li>
+          <li class="col">
+            <input class="btn-check route-choice" type="checkbox" name="places" id="choice-chair" value="Чёртов стул">
+            <label class="card route-card route-card-light" for="choice-chair">
+              <img class="card-img" src="images/chairR.jpg" alt="" loading="lazy">
+              <span class="card-img-overlay route-card-name">Чёртов стул</span>
+            </label>
+          </li>
+          <li class="col">
+            <input class="btn-check route-choice" type="checkbox" name="places" id="choice-valaam" value="Остров Валаам">
+            <label class="card route-card route-card-light" for="choice-valaam">
+              <img class="card-img" src="images/valaamR.jpeg" alt="" loading="lazy">
+              <span class="card-img-overlay route-card-name">Остров Валаам</span>
+            </label>
+          </li>
+          <li class="col">
+            <input class="btn-check route-choice" type="checkbox" name="places" id="choice-ruskeala" value="Горный парк Рускеала">
+            <label class="card route-card" for="choice-ruskeala">
+              <img class="card-img" src="images/ruskealaR.webp" alt="" loading="lazy">
+              <span class="card-img-overlay route-card-name">Горный парк Рускеала</span>
+            </label>
+          </li>
+          <li class="col">
+            <input class="btn-check route-choice" type="checkbox" name="places" id="choice-quay" value="Набережная г. Петрозаводска">
+            <label class="card route-card" for="choice-quay">
+              <img class="card-img" src="images/quayR.jpg" alt="" loading="lazy">
+              <span class="card-img-overlay route-card-name">Набережная г. Петрозаводска</span>
+            </label>
+          </li>
+          <li class="col">
+            <input class="btn-check route-choice" type="checkbox" name="places" id="choice-petroglyphs" value="Петроглифы Беломорья">
+            <label class="card route-card" for="choice-petroglyphs">
+              <img class="card-img" src="images/petroglyphsR.jpg" alt="" loading="lazy">
+              <span class="card-img-overlay route-card-name">Петроглифы Беломорья</span>
+            </label>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="route-help-places">
+        <h2 class="route-heading" id="route-help-places">Затрудняетесь с выбором?</h2>
+        <figure class="row route-promo align-items-start mb-0">
+          <figcaption class="col-12 col-sm-5">
+            <p>Собрали для Вас самые<br>интересные места Карелии</p>
+            <button type="button" class="btn route-button route-button-blue">К местам</button>
+          </figcaption>
+          <figure class="col-12 col-sm-7 mb-0">
+            <img class="route-promo-image" src="images/toPlacesR.jpg" alt="Зимний лес Карелии" loading="lazy">
+          </figure>
+        </figure>
+      </section>
+
+      <!-- form-label и form-control дают базовые стили bootstrap, route-field задаёт оформление поля -->
+      <section class="route-field-section" aria-labelledby="route-wishes-title">
+        <h2 class="route-heading" id="route-wishes-title">Дополнительные пожелания</h2>
+        <label class="form-label" for="route-wishes">Расскажите, что важно для Вас</label>
+        <textarea class="form-control route-field" name="wishes" id="route-wishes" rows="3" placeholder="Укажите пожелания" required aria-describedby="route-wishes-hint"></textarea>
+        <p class="route-field-hint" id="route-wishes-hint">Нажмите Enter, чтобы закончить ввод.</p>
+      </section>
+
+      <section class="route-field-section" aria-labelledby="route-contacts-title">
+        <h2 class="route-heading" id="route-contacts-title">Контактная информация</h2>
+        <label class="form-label" for="route-contacts">Укажите номер телефона и почту, чтобы мы могли связаться с Вами</label>
+        <textarea class="form-control route-field" name="contacts" id="route-contacts" rows="3" placeholder="Введите контакты" required aria-describedby="route-contacts-hint"></textarea>
+        <p class="route-field-hint" id="route-contacts-hint">Нажмите Enter, чтобы закончить ввод.</p>
+      </section>
+
+      <button type="submit" class="btn route-button route-button-send align-self-center" aria-haspopup="dialog">
+        Отправить заявку на путешествие
+      </button>
+    </form>
+  </main>
+
+  <footer class="route-footer">
+    <nav class="route-nav d-flex align-items-center" aria-label="Дополнительная навигация">
+      <img class="route-logo" src="logo/logo.png" alt="Карелия зимой">
+      <ul class="route-nav-list d-flex align-items-center list-unstyled m-0">
+        <li><button type="button" class="route-nav-link">Часто задаваемые вопросы</button></li>
+        <li><button type="button" class="route-nav-link">Контакты</button></li>
+        <li><span class="route-nav-link">Topina Anastasia</span></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <!-- js открывает окно успеха или ошибки по заполненности двух полей -->
+  <dialog class="route-dialog route-dialog-success" id="route-success" aria-labelledby="route-success-title" aria-describedby="route-success-description">
+    <button class="route-dialog-close" type="button" aria-label="Закрыть окно" autofocus>
+      <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
+        <path d="M5 5l22 22M27 5 5 27" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <article class="route-dialog-content d-flex flex-column align-items-center">
+      <h2 class="route-dialog-title" id="route-success-title">Заявка на путешествие<br>отправлена!</h2>
+      <p id="route-success-description">Мы свяжемся с Вами</p>
+      <a href="index.html" class="btn route-button route-button-home">Вернуться на главную</a>
+    </article>
+  </dialog>
+
+  <dialog class="route-dialog route-dialog-error" id="route-error" aria-labelledby="route-error-title">
+    <button class="route-dialog-close" type="button" aria-label="Закрыть окно" autofocus>
+      <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
+        <path d="M5 5l22 22M27 5 5 27" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <article class="route-dialog-content">
+      <h2 class="route-dialog-title" id="route-error-title">Заполните все поля</h2>
+    </article>
+  </dialog>
+
+  <script src="js/route.js"></script>
+</body>
+</html>

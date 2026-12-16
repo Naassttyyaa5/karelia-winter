@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_снежинка" data-name="снежинка" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 173.82 158">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #a0c4de;
+      }
+    </style>
+  </defs>
+  <g>
+    <rect class="cls-1" x="87.95" y="0" width="10.74" height="158" rx="2.36" ry="2.36" transform="translate(186.64 158) rotate(-180)"/>
+    <g>
+      <rect class="cls-1" x="76.13" y="10.83" width="10.74" height="32.03" rx="2.36" ry="2.36" transform="translate(145.5 -30.32) rotate(120)"/>
+      <rect class="cls-1" x="99.88" y="10.83" width="10.74" height="32.03" rx="2.36" ry="2.36" transform="translate(75.87 -77.73) rotate(60)"/>
+    </g>
+    <g>
+      <rect class="cls-1" x="76.13" y="115.86" width="10.74" height="32.03" rx="2.36" ry="2.36" transform="translate(8.04 268.41) rotate(-120)"/>
+      <rect class="cls-1" x="99.88" y="115.86" width="10.74" height="32.03" rx="2.36" ry="2.36" transform="translate(-61.59 157.09) rotate(-60)"/>
+    </g>
+  </g>
+  <g>
+    <rect class="cls-1" x="87.98" y=".05" width="10.74" height="158" rx="2.36" ry="2.36" transform="translate(208.48 37.73) rotate(120)"/>
+    <g>
+      <rect class="cls-1" x="36.9" y="47.19" width="10.74" height="32.03" rx="2.36" ry="2.36" transform="translate(75.87 -5.01) rotate(60)"/>
+      <rect class="cls-1" x="48.78" y="26.62" width="10.74" height="32.03" rx="2.36" ry="2.36"/>
+    </g>
+    <g>
+      <rect class="cls-1" x="127.87" y="99.71" width="10.74" height="32.03" rx="2.36" ry="2.36" transform="translate(266.48 231.45) rotate(-180)"/>
+      <rect class="cls-1" x="139.74" y="79.14" width="10.74" height="32.03" rx="2.36" ry="2.36" transform="translate(135.26 268.41) rotate(-120)"/>
+    </g>
+  </g>
+  <g>
+    <rect class="cls-1" x="87.98" y=".05" width="10.74" height="158" rx="2.36" ry="2.36" transform="translate(115.14 -41.32) rotate(60)"/>
+    <g>
+      <rect class="cls-1" x="139.06" y="47.19" width="10.74" height="32.03" rx="2.36" ry="2.36" transform="translate(271.38 -30.27) rotate(120)"/>
+      <rect class="cls-1" x="127.18" y="26.62" width="10.74" height="32.03" rx="2.36" ry="2.36" transform="translate(265.1 85.27) rotate(-180)"/>
+    </g>
+    <g>
+      <rect class="cls-1" x="48.09" y="99.71" width="10.74" height="32.03" rx="2.36" ry="2.36"/>
+      <rect class="cls-1" x="36.21" y="79.14" width="10.74" height="32.03" rx="2.36" ry="2.36" transform="translate(-61.62 83.59) rotate(-60)"/>
+    </g>
+  </g>
+</svg>

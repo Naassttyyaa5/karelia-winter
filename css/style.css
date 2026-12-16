@@ -1,0 +1,485 @@
+@charset "UTF-8";
+
+@font-face {
+  font-family: 'Unbounded';
+  src: url('../fonts/Unbounded-Regular.ttf');
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/Inter-Regular.otf');
+}
+
+:root {
+  --bg-color: #F4F7FA;
+  --dark-blue: #1D3557;
+  --blue-text: #2C3E50;
+  --light-blue: #A8C4DC;
+  --disabled-gray: #8E9AAB;
+  --pink: #C44569;
+  --pink-hover: #A83A57;
+  --pink-active: #8B1E3F;
+  
+  --font-unbounded: 'Unbounded';
+  --font-inter: 'Inter';
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--blue-text);
+  font-family: var(--font-inter);
+  font-size: clamp(14px, 1.17vw, 18px);
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+ul { list-style: none; }
+img { max-width: 100%; height: auto; display: block; }
+
+.hero-section { /* контент шапка */
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: clamp(350px, 58vw, 800px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: clamp(16px, 1.4vw, 24px);
+}
+
+.hero-photo { /* фото на фоне шапки */
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.hero-content { /* H1 H2 */
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: clamp(5px, 1.4vw, 20px); 
+  padding-left: clamp(10px, 6vw, 20px);
+}
+
+.page-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(32px, 7vw, 96px);
+  margin-top: clamp(32px, 7vw, 96px);
+  margin-bottom: clamp(32px, 7vw, 96px);
+  padding: 0 clamp(16px, 2vw, 24px);
+}
+
+/* Шапка */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding-top: clamp(15px, 5.3vw, 72px);
+  margin-bottom: clamp(30px, 5.8vw, 80px); 
+  gap: clamp(8px, 2vw, 24px);
+}
+
+.logo-link { /* обертка */
+  z-index: 2; 
+  display: flex;
+  align-items: center;
+  margin-right: clamp(-144px, -10vw, -130px); /* правый край обёртки */ 
+}
+
+.logo-img { /* картинка лого */ 
+  width: clamp(35px, 8vw, 100px);
+  height: auto;
+  display: block;
+  margin-left: clamp(70px, 6vw, 85px);   
+  margin-top: clamp(-32px, -2.5vw, -10px); 
+  margin-bottom: clamp(10px, 2.5vw, 32px); 
+}
+
+.main-nav { /* прямгоульник навигации */
+  width: max-content; /* сжимание подложки */
+  max-width: 95%;
+  height: clamp(32px, 3.5vw, 48px);
+  background-color: var(--bg-color);
+  border-radius: clamp(16px, 1.7vw, 24px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 clamp(8px, 2vw, 60px) 0 clamp(140px, 10vw, 240px);
+}
+
+.nav-list { /* список меню */
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: clamp(4px, 1.5vw, 72px); 
+}
+
+.nav-link { /* кнопки в навигации */
+  text-decoration: none;
+  font-family: var(--font-inter);
+  font-size: clamp(10px, 1.2vw, 16px); 
+  color: var(--blue-text);
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav-link:hover { color: var(--light-blue); }
+.nav-link:active { color: var(--dark-blue); }
+.nav-link.disabled { color: var(--disabled-gray); }
+
+
+.hero-title { /* текст H1 */
+  font-family: var(--font-unbounded);
+  font-size: clamp(32px, 5.1vw, 70px);
+  color: var(--dark-blue);
+  line-height: 1.1;
+  text-align: left;
+}
+
+.hero-subtitle { /* подзаголовок */
+  font-family: var(--font-inter);
+  font-weight: 700;
+  font-size: clamp(18px, 2.34vw, 32px);
+  color: var(--bg-color);
+  margin-top: 0;
+  text-align: left;
+}
+
+section { /* все секции */
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.region { 
+  align-items: center;
+}
+
+.section-title { /* заголовок О регионе */
+  font-family: var(--font-unbounded);
+  font-size: clamp(26px, 3.5vw, 48px);
+  color: var(--dark-blue);
+  margin-top: 0;
+  margin-bottom: clamp(24px, 4.1vw, 56px);
+  text-align: center;
+}
+
+.section-heading { /* заголовки */
+  font-family: var(--font-unbounded);
+  font-size: clamp(18px, 1.9vw, 26px);
+  color: var(--dark-blue);
+  margin-bottom: clamp(24px, 4.1vw, 56px); 
+}
+
+
+.region-icons { /* контейнер иконки */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(8px, 2vw, 24px);
+  width: 100%;
+}
+
+.icon-item { /* иконка с текстом */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1 0 180px; 
+  max-width: none; 
+}
+
+.icon-circle { /* рамка иконка */
+  width: clamp(65px, 6.6vw, 90px);
+  height: clamp(65px, 6.6vw, 90px);
+  border: 1px solid var(--light-blue);
+  border-radius: clamp(10px, 1vw, 18px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-circle img { /* икнока */
+  width: clamp(40px, 4.4vw, 60px);
+  height: clamp(40px, 4.4vw, 60px);
+}
+
+.card-lg { /* карточки 1 */
+  width: 100%;
+  max-width: 330px;
+  height: 380px;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-wide { /* карточки 2 */
+  width: 100%;
+  max-width: 580px;
+  height: 275px;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+}
+
+.card-lg img, .card-wide img { /* картинки в карточках */
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* заполнение */
+  border-radius: 18px;
+}
+
+.card-tag { /* подложка */
+  align-self: flex-start;
+  margin-top: -364px;
+  z-index: 2;
+  background-color: var(--pink);
+  color: var(--bg-color);
+  font-size: clamp(10px, 1vw, 14px);
+  padding: 6px 12px;
+  border-radius: 0 6px 6px 0;
+}
+
+/* направления */
+.destinations-layout { /* контейнер для фото и текста */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.gallery { /* картинки */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+  flex: 1 1 100%;
+  max-width: 700px;
+}
+
+.text-content { /* текст в секциях */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.destinations .text-content { /* текст направления */
+  flex: 0 1 330px;
+  max-width: 350px;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.text-content p {
+  margin-bottom: 32px;
+}
+
+/* активности */
+.activity-cards { /* список карточек */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+}
+
+
+.card-wrapper:nth-child(2) { 
+  margin-top: max(0px, calc((100vw - 900px) * 0.1)); 
+}
+
+.card-wrapper:nth-child(3) { 
+  margin-top: max(0px, calc((100vw - 900px) * 0.2)); 
+}
+
+.card-wrapper { /* обертка карточки */
+  flex: 1 1 280px;
+  max-width: 330px;
+  display: flex;
+  justify-content: center;
+}
+
+/* история и культура */
+.culture {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+}
+
+.culture .text-content {  /* текст ширина */
+  flex: 0 1 380px; 
+  max-width: 380px; 
+}
+
+.culture .card-wide { /* карточка ширина */
+  flex: 0 1 650px; 
+  max-width: 650px;
+  margin-top: 0; 
+}
+
+/* маршрут */
+.route { /* контейнер маршрута */
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+  gap: clamp(4px, 2vw, 40px); 
+}
+
+.route .text-content {
+  flex: 0 1 600px;
+  max-width: 600px;
+}
+
+.route-decor { /* контейнер карточки */
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end; 
+  margin: 0;
+  flex: 0 1 300px; 
+}
+
+.route-decor img { /* картинка */
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  display: block;
+  margin-top: clamp(-20px, 6vw, 96px);
+}
+
+/* кнопки */
+.btn {
+  width: clamp(120px, 18.3vw, 250px);
+  height: clamp(35px, 4.4vw, 60px);
+  border-radius: clamp(10px, 1.17vw, 16px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-inter);
+  font-size: clamp(10px, 1.17vw, 16px);
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.btn-blue {
+  background-color: var(--dark-blue);
+  color: var(--bg-color);
+}
+
+.btn-blue:hover {
+  background-color: var(--bg-color);
+  border-color: var(--dark-blue);
+  color: var(--dark-blue);
+}
+
+.btn-blue:active {
+  background-color: var(--blue-text);
+  color: var(--bg-color);
+}
+
+.btn-pink {
+  background-color: var(--pink);
+  color: var(--bg-color);
+}
+
+.btn-pink:hover {
+  background-color: var(--pink-hover);
+}
+
+.btn-pink:active {
+  background-color: var(--pink-active);
+}
+
+/* подвал */
+.site-footer {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: clamp(30px, 4.4vw, 60px);
+  gap: clamp(4px, 1vw, 10px);
+}
+
+.footer-logo-link { /* обертка лого */
+  z-index: 2; 
+  display: flex;
+  align-items: center;
+  margin-right: clamp(-144px, -10vw, -79px); 
+}
+
+.footer-logo-link .logo-img { /* лого */
+  margin-left: clamp(5px, 7vw, 85px); 
+  /*margin-top: clamp(-31px, -1vw, 0px); 
+  margin-bottom: clamp(0px, 1vw, 31px); */
+  margin-top: clamp(-40px, calc(-1.5vw - max(0px, 100vw - 1000px) * 0.01 - clamp(0px, 100vw - 1000px, 2px)), -5px); 
+  margin-bottom: clamp(5px, calc(1.5vw + max(0px, 100vw - 1000px) * 0.01 + clamp(0px, 100vw - 1000px, 2px)), 40px); 
+}
+
+.footer-nav { /* подложка */
+  width: max-content;
+  max-width: 95%;
+  height: clamp(32px, 3.5vw, 48px); 
+  background-color: var(--light-blue);
+  border-radius: clamp(16px, 1.7vw, 24px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 clamp(8px, 5vw, 60px) 0 clamp(80px, 16vw, 200px);
+}
+
+.footer-nav .nav-list { /*отступ мд кнопками */
+  gap: clamp(10px, 8vw, 96px);
+}
+
+.footer-link { color: var(--blue-text); }
+.footer-link:hover { color: var(--bg-color); }
+.footer-link:active {color: var(--dark-blue)}
+
+a.btn.btn-pink {
+  text-decoration: none;
+}
+
+a.btn.btn-blue {
+  text-decoration: none;
+  border-bottom: none;
+}
+

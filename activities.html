@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Программа активностей в Карелии.">
+  <title>Программа активностей — Карелия зимой</title>
+  <link rel="stylesheet" href="css/activities.css">
+</head>
+<body>
+
+  <header class="hero-section">
+    <nav class="site-header" aria-label="Основная навигация">
+      <ul class="main-nav">
+        <li>
+          <a href="index.html" class="logo-link">
+            <img src="logo/logo.png" alt="Карелия зимой — на главную" class="logo-img">
+          </a>
+        </li>
+        <li>
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">О проекте</a></li>
+            <li><button type="button" class="nav-link" aria-current="page">Каталог активностей</button></li>
+            <li><button type="button" class="nav-link">Каталог мест</button></li>
+            <li><a href="route.html" class="nav-link">Форма заявки</a></li>
+            <li><button type="button" class="nav-link">Контакты</button></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <hgroup class="hero-content">
+      <h1 class="hero-title">Программа<br>активностей</h1>
+      <p class="hero-subtitle">найдите то, что по-настоящему<br>вдохновляет вас</p>
+    </hgroup>
+  </header>
+
+  <main class="page-container">
+
+    <section class="recommendations">
+      <h2 class="section-heading">Наши рекомендации</h2>
+      <p class="recommendations-intro">Откройте для себя активный отдых</p>
+
+      <article class="recommendations-grid" aria-labelledby="recommendation-title">
+        <figure class="card-lg">
+          <img src="images/yalgora1A.jpg" alt="Горнолыжный курорт Ялгора">
+        </figure>
+        <figure class="card-lg">
+          <img src="images/yalgora2A.png" alt="Отдых на курорте">
+        </figure>
+        <header class="text-content">
+          <h3 class="card-title" id="recommendation-title">Горнолыжный курорт Ялгора</h3>
+          <p>Горные трассы, свежий снег<br>и море адреналина</p>
+          <p>Испытайте склоны разной сложности</p>
+          <a href="#yalgora-card" class="btn btn-blue">Подробнее</a>
+        </header>
+      </article>
+    </section>
+
+    <section class="activities-list">
+      <h2 class="section-heading">Подборка активностей</h2>
+
+      <ul class="activities-grid">
+
+        <li>
+          <article class="activity-card">
+            <figure class="card-lg">
+              <img src="images/fishingA.JPG" alt="Рыбалка на озере">
+            </figure>
+            <header class="text-content">
+              <h3 class="card-title">Рыбалка на озере</h3>
+              <p>Попробуйте традиционную зимнюю рыбалку<br>на замёрзших карельских озёрах</p>
+              <button type="button" class="btn btn-blue" data-dialog="fishing-dialog" aria-haspopup="dialog" aria-controls="fishing-dialog">Подробнее</button>
+            </header>
+          </article>
+        </li>
+
+        <li>
+          <article class="activity-card">
+            <figure class="card-lg">
+              <img src="images/snowmobileA.JPG" alt="Катание в собачьих упряжках и снегоходах">
+            </figure>
+            <header class="text-content">
+              <h3 class="card-title">Катание в собачьих упряжках и снегоходы</h3>
+              <p>Прокатитесь по заснеженным лесам<br>вместе с дружелюбными хаски</p>
+              <p>Отправьтесь по зимним тропам и<br>замёрзшим озёрам на снегоходах</p>
+              <button type="button" class="btn btn-blue" data-dialog="dogs-dialog" aria-haspopup="dialog" aria-controls="dogs-dialog">Подробнее</button>
+            </header>
+          </article>
+        </li>
+
+        <li>
+          <article class="activity-card">
+            <figure class="card-lg">
+              <img src="images/footA.JPG" alt="Пешие прогулки">
+            </figure>
+            <header class="text-content">
+              <h3 class="card-title">Пешие прогулки</h3>
+              <p>Насладитесь тишиной леса,<br>соеденитесь с природой</p>
+              <button type="button" class="btn btn-blue" data-dialog="foot-dialog" aria-haspopup="dialog" aria-controls="foot-dialog">Подробнее</button>
+            </header>
+          </article>
+        </li>
+
+        <li>
+          <article class="activity-card" id="yalgora-card">
+            <figure class="card-lg">
+              <img src="images/yalgora3A.JPG" alt="Горнолыжный курорт Ялгора">
+            </figure>
+            <header class="text-content">
+              <h3 class="card-title">Горнолыжный курорт Ялгора</h3>
+              <p>Почувствуйте скорость на трассах,<br>покоряйте склоны на горных лыжах<br>и сноубордах</p>
+              <button type="button" class="btn btn-blue" data-dialog="yalgora-dialog" aria-haspopup="dialog" aria-controls="yalgora-dialog">Подробнее</button>
+            </header>
+          </article>
+        </li>
+
+      </ul>
+    </section>
+
+    <section class="culture-grid">
+      <header class="text-content">
+        <h2 class="section-heading">Прикоснитесь к истории Карелии</h2>
+        <p>Уникальные памятники, петроглифы<br>и места силы</p>
+        <button type="button" class="btn btn-blue">К местам</button>
+      </header>
+
+      <figure class="card-wide">
+        <img src="images/toPlacesA.jpg" alt="Культура Карелии">
+      </figure>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <nav class="footer-nav" aria-label="Дополнительная навигация">
+      <a href="index.html" class="logo-link">
+        <img src="logo/logo.png" alt="Карелия зимой — на главную" class="logo-img">
+      </a>
+      <ul class="nav-list">
+        <li><button type="button" class="nav-link footer-link" disabled>Часто задаваемые вопросы</button></li>
+        <li><button type="button" class="nav-link footer-link">Контакты</button></li>
+        <li><span class="nav-link footer-copy">&copy; Topina Anastasia</span></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <dialog class="activity-dialog" id="fishing-dialog" aria-labelledby="fishing-dialog-title">
+    <button class="activity-dialog-close" type="button" aria-label="Закрыть окно" autofocus>
+      <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
+        <path d="M5 5l22 22M27 5 5 27"
+          fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <article class="activity-dialog-grid">
+      <header class="activity-dialog-copy">
+        <h2 class="activity-dialog-title" id="fishing-dialog-title">Рыбалка на озере</h2>
+        <p>Попробуйте настоящий зимний отдых<br>в Карелии - отправляйтесь на озеро<br>и проведите время на природе вдали<br>от городской суеты</p>
+        <dl class="activity-dialog-facts">
+          <dt>Расположение</dt>
+          <dd>Озёра в окрестностях Петрозаводска,<br>возможна организация выезда на Сямозеро<br>и другие водоёмы региона</dd>
+          <dt>Сезон</dt>
+          <dd>С середины декабря до начала апреля,<br>в зависимости от ледовой обстановки<br>и погодных условий</dd>
+          <dt>Время</dt>
+          <dd>Продолжительность программы - до 5 часов</dd>
+        </dl>
+      </header>
+      <figure class="activity-dialog-photo">
+        <img src="images/fishingMW.JPG" alt="Рыбак с ледобуром на озере">
+      </figure>
+    </article>
+  </dialog>
+
+  <dialog class="activity-dialog" id="dogs-dialog" aria-labelledby="dogs-dialog-title">
+    <button class="activity-dialog-close" type="button" aria-label="Закрыть окно" autofocus>
+      <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
+        <path d="M5 5l22 22M27 5 5 27"
+          fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <article class="activity-dialog-grid">
+      <header class="activity-dialog-copy">
+        <h2 class="activity-dialog-title" id="dogs-dialog-title">Собачьи упряжки и снегоходы</h2>
+        <p>Отличный вариант для тех, кто хочет<br>совместить активный отдых, природу<br>и яркие впечатления за один день</p>
+        <dl class="activity-dialog-facts">
+          <dt>Расположение</dt>
+          <dd>Локации находятся примерно в 30 км<br>от столицы республики</dd>
+          <dt>Сезон</dt>
+          <dd>Декабря - апрель, при наличии<br>устойчивого снежного покрова</dd>
+          <dt>Время</dt>
+          <dd>Продолжительность программы - до 4 часов</dd>
+        </dl>
+      </header>
+      <figure class="activity-dialog-photo">
+        <img src="images/dogsMW.JPG" alt="Упряжка хаски на заснеженном озере">
+      </figure>
+    </article>
+  </dialog>
+
+  <dialog class="activity-dialog" id="foot-dialog" aria-labelledby="foot-dialog-title">
+    <button class="activity-dialog-close" type="button" aria-label="Закрыть окно" autofocus>
+      <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
+        <path d="M5 5l22 22M27 5 5 27"
+          fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <article class="activity-dialog-grid">
+      <header class="activity-dialog-copy">
+        <h2 class="activity-dialog-title" id="foot-dialog-title">Пешие прогулки</h2>
+        <p>Отправьтесь на неспешную прогулку<br>и откройте для себя тихую Карелию<br>в её самом спокойном и красивом состоянии</p>
+        <dl class="activity-dialog-facts">
+          <dt>Расположение</dt>
+          <dd>Окрестности Петрозаводска, а также<br>маршрут возле курорта Ягора</dd>
+          <dt>Сезон</dt>
+          <dd>Декабрь - апрель, в зависимости<br>от погодных условий</dd>
+          <dt>Время</dt>
+          <dd>Продолжительность программы<br>Вы выбираете сами, основываясь<br>на своих желаниях и подготовке</dd>
+        </dl>
+      </header>
+      <figure class="activity-dialog-photo">
+        <img src="images/footMW.JPG" alt="Турист на заснеженной лесной тропе">
+      </figure>
+    </article>
+  </dialog>
+
+  <dialog class="activity-dialog" id="yalgora-dialog" aria-labelledby="yalgora-dialog-title">
+    <button class="activity-dialog-close" type="button" aria-label="Закрыть окно" autofocus>
+      <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
+        <path d="M5 5l22 22M27 5 5 27"
+          fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <article class="activity-dialog-grid">
+      <header class="activity-dialog-copy">
+        <h2 class="activity-dialog-title" id="yalgora-dialog-title">Ялгора</h2>
+        <p>Любите скорость, снег и активный отдых? Добро пожаловать<br>на «Ялгору» - горнолыжный курорт<br>в Карелии</p>
+        <dl class="activity-dialog-facts">
+          <dt>Расположение</dt>
+          <dd>Всего 15 км от Петрозаводска</dd>
+          <dt>Сезон</dt>
+          <dd>Ноябрь - апрель, точные даты<br>открытия сезона определяются<br>погодными условиями</dd>
+          <dt>Время</dt>
+          <dd>Время работы с 10:00 до 22:00 ежедневно</dd>
+        </dl>
+      </header>
+      <figure class="activity-dialog-photo">
+        <img src="images/yalgoraMW.png" alt="Сноубордист на горнолыжном склоне">
+      </figure>
+    </article>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

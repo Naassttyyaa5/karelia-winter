@@ -1,0 +1,432 @@
+@font-face {
+  font-family: 'Unbounded';
+  src: url('../fonts/Unbounded-Regular.ttf');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/Inter-Regular.otf');
+  font-display: swap;
+}
+
+:root {
+  --bg-color: #F4F7FA;
+  --dark-blue: #1D3557;
+  --blue-text: #2C3E50;
+  --light-blue: #A8C4DC;
+  --field-muted: #8E9AAB;
+  --route-pink: #C44569;
+  --route-pink-hover: #A83A57;
+  --route-red: #8B1E3F;
+  --route-green: #299D8F;
+  --font-unbounded: 'Unbounded', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+  --page-padding: clamp(16px, 2vw, 24px);
+  --section-gap: clamp(32px, 7vw, 96px);
+  --route-gutter: clamp(8px, 1.3vw, 20px);
+  --route-button-height: clamp(35px, 4.4vw, 60px);
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--blue-text);
+  font-family: var(--font-inter);
+  font-size: clamp(14px, 1.17vw, 18px);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.route-header {
+  padding-top: clamp(15px, 5.3vw, 72px);
+  margin-bottom: clamp(36px, 5.8vw, 80px);
+}
+
+.route-nav {
+  width: max-content;
+  max-width: calc(100% - 16px);
+  height: clamp(32px, 3.5vw, 48px);
+  padding-top: 0;
+  padding-right: clamp(4px, 2vw, 60px);
+  padding-bottom: 0;
+  padding-left: clamp(4px, calc(8vw - 26px), 64px);
+  margin: 0 auto;
+  gap: clamp(4px, 2vw, 24px);
+  border-radius: clamp(16px, 1.7vw, 24px);
+  background-color: var(--light-blue);
+}
+
+.route-logo {
+  flex: 0 0 auto;
+  width: clamp(35px, 8vw, 100px);
+  height: auto;
+  margin-top: clamp(-32px, -2.5vw, -10px);
+  margin-bottom: clamp(10px, 2.5vw, 32px);
+}
+
+.route-nav-list {
+  gap: clamp(3px, 1vw, 24px);
+  font-size: min(clamp(10px, 1.2vw, 16px), 2vw);
+  white-space: nowrap;
+}
+
+.route-nav-link {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--blue-text);
+  font: inherit;
+  text-decoration: none;
+}
+
+a.route-nav-link,
+button.route-nav-link {
+  transition: color 0.2s ease;
+}
+
+a.route-nav-link:hover,
+button.route-nav-link:hover {
+  color: var(--bg-color);
+}
+
+a.route-nav-link:active,
+button.route-nav-link:active {
+  color: var(--dark-blue);
+}
+
+.route-footer {
+  margin-block: clamp(36px, 6vw, 80px) clamp(30px, 4.4vw, 60px);
+}
+
+.route-footer .route-nav {
+  padding-left: clamp(4px, calc(6vw - 18px), 64px);
+  padding-right: clamp(4px, 3vw, 60px);
+}
+
+.route-footer .route-logo {
+  margin-top: clamp(-40px, calc(-1.5vw - max(0px, 100vw - 1000px) * 0.01 - clamp(0px, 100vw - 1000px, 2px)), -5px);
+  margin-bottom: clamp(5px, calc(1.5vw + max(0px, 100vw - 1000px) * 0.01 + clamp(0px, 100vw - 1000px, 2px)), 40px);
+}
+
+.route-footer .route-nav-list {
+  gap: clamp(8px, 4vw, 96px);
+}
+
+.route-container {
+  width: 100%;
+  max-width: 1200px;
+  padding-inline: var(--page-padding);
+}
+
+.route-intro {
+  margin-bottom: var(--section-gap);
+}
+
+.route-title,
+.route-heading,
+.route-dialog-title {
+  color: var(--dark-blue);
+  font-family: var(--font-unbounded);
+  font-weight: normal;
+  line-height: 1.1;
+}
+
+.route-title {
+  margin: 0 0 clamp(12px, 2vw, 24px);
+  font-size: clamp(32px, 5.1vw, 70px);
+}
+
+.route-subtitle {
+  margin: 0;
+  color: var(--dark-blue);
+  font-size: clamp(18px, 2.34vw, 32px);
+  line-height: 1.14;
+}
+
+.route-form {
+  gap: var(--section-gap);
+}
+
+.route-heading {
+  margin: 0 0 clamp(18px, 2.6vw, 44px);
+  font-size: clamp(26px, 3.5vw, 48px);
+}
+
+.route-cards,
+.route-promo { /* общие отступы для сеток карточек и подсказок */
+  --bs-gutter-x: var(--route-gutter); /* горизонтальный отступ между колонками bootstrap */
+  --bs-gutter-y: var(--route-gutter); /* вертикальный отступ между рядами bootstrap */
+}
+
+.route-cards > .col { /* ограничение ширины колонки с карточкой */
+  max-width: calc(360px + var(--route-gutter));
+}
+
+.route-card { /* оформление карточки выбора */
+  position: relative; /* рамка и подпись располагаются внутри карточки */
+  aspect-ratio: 10 / 11; /* карточка выше своей ширины */
+  overflow: hidden; /* обрезка фото по скруглённым краям */
+  border: 0;
+  border-radius: 18px;
+  background-color: var(--bg-color);
+  color: var(--blue-text);
+  cursor: pointer;
+}
+
+.route-card-light { /* светлый текст на тёмных фото */
+  color: var(--bg-color);
+}
+
+.route-card .card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.2s ease;
+}
+
+.route-card-name {
+  top: clamp(8px, 1.2vw, 18px);
+  bottom: auto; /* нет привязки к нижнему краю -> слой подписи занимает h по содержимому */
+  padding: 0 8px;
+  color: inherit;
+  font-size: clamp(12px, 1.15vw, 18px);
+  line-height: 1.25;
+  text-align: center;
+  transition: opacity 0.2s ease;
+}
+
+.route-card::after {
+  position: absolute;
+  inset: 0;
+  border: 3px solid transparent;
+  border-radius: inherit;
+  pointer-events: none;
+  content: ''; /* создаёт пустой слой для рамки */
+  transition: border-color 0.2s ease;
+}
+
+.route-card:hover::after,
+.route-choice:focus-visible + .route-card::after { /* рамка при наведении и фокусе с клавиатуры */
+  border-color: var(--dark-blue);
+}
+
+.route-choice:checked + .route-card .card-img,
+.route-choice:checked + .route-card .route-card-name { /* фото и подпись выбранной карточки становятся полупрозрачными */
+  opacity: 0.5;
+}
+
+.route-promo p {
+  margin-bottom: clamp(12px, 1.7vw, 26px);
+}
+
+.route-promo-image { /* широкое фото */
+  display: block;
+  width: 100%;
+  aspect-ratio: 3.15; /* фото в 3.15 шире своей высоты */
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.route-button { /* общие настройки кнопок bootstrap */
+  --bs-btn-border-width: 0;
+  --bs-btn-border-radius: 20px;
+  --bs-btn-font-size: clamp(10px, 1.17vw, 16px);
+  --bs-btn-color: var(--bg-color);
+  --bs-btn-hover-color: var(--bg-color);
+  --bs-btn-active-color: var(--bg-color);
+  display: inline-flex; /* выравнивание текста внутри кнопки через flex */
+  align-items: center;
+  justify-content: center;
+  min-height: var(--route-button-height);
+  padding: 8px clamp(16px, 2.5vw, 40px);
+  box-shadow: none; /* убирает тень кнопки */
+}
+
+.route-button:focus-visible { /* состояние кнопки при фокусе с клавиатуры */
+  outline: 0;
+  box-shadow: none;
+}
+
+.route-button-blue {
+  --bs-btn-bg: var(--dark-blue);
+  --bs-btn-hover-bg: var(--bg-color);
+  --bs-btn-hover-color: var(--dark-blue);
+  --bs-btn-active-bg: var(--blue-text);
+  --bs-btn-border-width: 1px;
+  --bs-btn-border-color: transparent; /* прозрачный цвет рамки */
+  --bs-btn-hover-border-color: var(--dark-blue);
+  --bs-btn-active-border-color: transparent; /* подчёркивает текст кнопки */
+  width: clamp(120px, 18.3vw, 250px);
+  max-width: 100%;
+  padding: 4px 8px;
+}
+
+.route-field-section .form-label { /* подписи над полями ввода */
+  display: block;
+  margin-bottom: clamp(10px, 1.5vw, 22px);
+  color: var(--dark-blue);
+  font-size: clamp(15px, 1.6vw, 26px);
+}
+
+.route-field { /* оформление полей ввода */
+  width: 100%;
+  max-width: 850px;
+  min-height: clamp(88px, 7vw, 110px);
+  padding: 12px clamp(10px, 1.1vw, 18px);
+  border: 1px solid rgb(168 196 220 / 50%);
+  border-radius: 18px;
+  background-color: #F9FBFD;
+  color: var(--blue-text);
+  font: inherit;
+  caret-color: var(--blue-text);
+  resize: none;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.route-field::placeholder { /* цвет и прозрачность подсказки внутри поля */
+  color: var(--field-muted);
+  opacity: 0.5;
+}
+
+.route-field:not(:placeholder-shown) { /* голубая рамка у заполненного поля */
+  border-color: var(--light-blue);
+}
+
+.route-field:hover,
+.route-field:focus { /* тёмная рамка при наведении или фокусе */
+  border-color: var(--blue-text);
+  background-color: #F9FBFD;
+  color: var(--blue-text);
+  outline: 0;
+  box-shadow: none;
+}
+
+.route-field:focus:not(:placeholder-shown) { /* голубая рамка при вводе текста */
+  border-color: var(--light-blue);
+}
+
+.route-field:hover::placeholder,
+.route-field:focus::placeholder { /* подсказка темнеет при наведении или фокусе */
+  color: var(--blue-text);
+  opacity: 1;
+}
+
+.route-field-hint { /* подсказка под полем изначально скрыта */
+  display: none;
+  margin: 6px 0 0;
+  font-size: 0.85em;
+}
+
+.route-field:focus + .route-field-hint { /* показывает подсказку под активным полем */
+  display: block;
+}
+
+.route-button-send { 
+  --bs-btn-bg: var(--route-pink);
+  --bs-btn-hover-bg: var(--route-pink-hover);
+  --bs-btn-active-bg: var(--route-red);
+  --bs-btn-disabled-bg: #E5C8D1;
+  --bs-btn-disabled-color: var(--bg-color);
+  --bs-btn-disabled-opacity: 1;
+}
+
+body:has(.route-dialog[open]) { /* запрет прокрутки страницы при открытом окне */
+  overflow: hidden;
+}
+
+.route-dialog { /* размер и центрирование модальных окон */
+  position: fixed;
+  inset: 0;
+  width: calc(100% - 32px);
+  max-height: calc(100dvh - 32px);
+  height: fit-content; /* по содержанию */
+  margin: auto;
+  padding: clamp(42px, 6vw, 88px) clamp(20px, 4vw, 64px) clamp(28px, 4vw, 56px);
+  border: 0;
+  border-radius: 12px;
+  color: var(--bg-color);
+  text-align: center;
+}
+
+.route-dialog::backdrop { /* затемнение страницы за окном */
+  background: rgb(0 0 0 / 70%);
+}
+
+.route-dialog-success {
+  max-width: 814px;
+  background-color: var(--route-green);
+}
+
+.route-dialog-error {
+  max-width: 634px;
+  padding-block: clamp(48px, 6vw, 77px);
+  background-color: var(--route-red);
+}
+
+.route-dialog-title {
+  margin: 0;
+  color: inherit;
+  font-size: clamp(22px, 3.1vw, 44px);
+  line-height: 1.15;
+}
+
+.route-dialog-content p {
+  margin: clamp(14px, 1.4vw, 24px) 0 clamp(12px, 1.2vw, 20px);
+}
+
+.route-button-home { /* цвета и размер кнопки на главную */
+  --bs-btn-bg: var(--bg-color);
+  --bs-btn-color: var(--blue-text);
+  --bs-btn-hover-bg: var(--blue-text);
+  --bs-btn-hover-color: var(--bg-color);
+  --bs-btn-active-bg: var(--dark-blue);
+  --bs-btn-active-color: var(--bg-color);
+  width: min(100%, 224px);
+  white-space: nowrap;
+}
+
+.route-dialog-close { /* крестик закрытия окна успех */
+  --close-accent: #2A9D8F;
+  --close-pressed: #BFDCD9;
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: clamp(34px, 3vw, 44px);
+  aspect-ratio: 1; /* 1 к 1 */
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: var(--bg-color);
+  color: var(--close-accent);
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.route-dialog-error .route-dialog-close { /* цвета крестика в окне ошибки */
+  --close-accent: #8B1E3F;
+  --close-pressed: #E5C8D1;
+}
+
+.route-dialog-close:hover {
+  background-color: var(--close-accent);
+  color: var(--bg-color);
+}
+
+.route-dialog-close:active {
+  background-color: var(--close-pressed);
+  color: var(--bg-color);
+}
+
+.route-dialog-close:focus-visible {
+  outline: 0; /* убирает внешнюю обводку */
+}
+
+.route-dialog-close svg {
+  display: block;
+  width: 60%;
+  height: auto;
+  pointer-events: none;
+}
