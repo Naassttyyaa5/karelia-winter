@@ -60,7 +60,7 @@ a {
   width: 100%;
   min-height: clamp(350px, 58vw, 800px);
   padding-top: clamp(16px, 1.4vw, 24px);
-  background-image: url('/images/activities.JPG');
+  background-image: url('../images/activities.JPG');
   background-size: cover; /* обрезка */
   background-position: center top;
   background-repeat: no-repeat;
